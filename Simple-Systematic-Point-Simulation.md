@@ -140,22 +140,24 @@ Summary Statistics
 
   mean.Cover.Area mean.Effort   mean.n no.zero.n  mean.ER mean.se.ER sd.mean.ER
 1         1130973         100 481.7728         0 4.817728   0.224798  0.2161754
-
+```
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 Estimates of Abundance (N)
 
   Truth mean.Estimate percent.bias   RMSE CI.coverage.prob mean.se sd.of.means
 1  2000       1978.28        -1.09 135.26             0.95  134.01      133.57
-
+```
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+```
 Estimates of Density (D)
 
   Truth mean.Estimate percent.bias         RMSE CI.coverage.prob      mean.se  sd.of.means
 1 0.002   0.001978284    -1.085784 0.0001352564        0.9469469 0.0001340121 0.0001335687
-
+```
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
+```
 Detection Function Values
 
   mean.observed.Pa mean.estimate.Pa sd.estimate.Pa mean.ESW sd.ESW
