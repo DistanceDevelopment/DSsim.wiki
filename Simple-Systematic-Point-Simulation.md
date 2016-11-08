@@ -46,7 +46,7 @@ set.seed(735)
 check.sim.setup(sim)
 
 ```
-plot here
+![Sim Setup](images/SystematicPointExample.jpg)
 ```
 
 # Run the simulation
