@@ -46,7 +46,7 @@ set.seed(735)
 check.sim.setup(sim)
 
 ```
-![Sim Setup](SystematicPointExample.jpg)
+![Sim Setup Image](SystematicPointExample.jpeg)
 ```
 
 # Run the simulation
