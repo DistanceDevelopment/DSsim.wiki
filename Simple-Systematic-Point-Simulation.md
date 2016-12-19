@@ -50,7 +50,7 @@ check.sim.setup(sim)
 ```
 
 # Run the simulation
-sim <- run(sim, run/run.parallel = TRUE, max.cores = 4)
+sim <- run(sim, run.parallel = TRUE, max.cores = 4)
 
 # View the results
 summary(sim)
