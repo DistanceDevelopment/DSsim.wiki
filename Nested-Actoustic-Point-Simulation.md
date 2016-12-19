@@ -24,7 +24,10 @@ plot(density, style = "blocks")
 plot(region, add = TRUE)
 
 # Make population with 500 individuals in each strata
-pop.desc <- make.population.description(region, density, N = c(500,500), fixed.N = TRUE)
+pop.desc <- make.population.description(region, 
+                                        density, 
+                                        N = c(500,500), 
+                                        fixed.N = TRUE)
 
 # Make the detectability description
 detect <- make.detectability(key.function = "hn", 
