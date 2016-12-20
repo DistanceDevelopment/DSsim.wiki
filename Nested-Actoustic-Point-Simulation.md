@@ -50,6 +50,11 @@ plot(region)
 # Blue circles are simple detector (do not record distances)
 plot(transects)
 
+```
+![Transects Image](nestedpointtransects.png)
+
+```
+
 # Define the analyses
 analyses <- make.ddf.analysis.list(dsmodel = list(~cds(key = "hn", formula = ~1)), 
                                    method = "ds", 
@@ -63,6 +68,17 @@ point.sim <- make.simulation(reps = 999,
                              population.description.obj = pop.desc, 
                              detectability.obj = detect, 
                              ddf.analyses.list = analyses)
+
+# Check simulation setup
+check.sim.setup(point.sim)
+
+```
+
+In this simulation setup we can see that there are two types of detections in the bottom left plot, those with shaded cyan circles and those with unfilled circles. The shaded circles represent the detections where distances were recorded and the unfilled circles represent the detections where no distance was recorded. We can see that as expected the shaded circles appear in clusters around the complex detectors represented by the purple triangles. The unfilled detections (those without distances) will be associated with the simple detectors indicated by the solid blue circles.
+
+![Simulation Setup Image](nestedpointsetup.png)
+
+```
 
 point.sim <- run(point.sim)
 summary(point.sim)
