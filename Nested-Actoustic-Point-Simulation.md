@@ -63,4 +63,55 @@ point.sim <- make.simulation(reps = 999,
                              population.description.obj = pop.desc, 
                              detectability.obj = detect, 
                              ddf.analyses.list = analyses)
+
+point.sim <- run(point.sim)
+summary(point.sim)
+
+Region:  region
+No. Repetitions:  999
+No. Failures:  0
+
+Design:  Systematic Nested Point Transect
+   nested.space  =  3 2
+   design.axis  =  0 0
+   spacing  =  15 20
+
+Population Detectability Summary:
+    key.function  =  hn
+    scale.param  =  5
+    truncation  =  15
+
+Analysis Summary:
+   Candidate Models:
+      Model  1 :  ~ cds(key = "hn", formula = ~1)  was selected  999  time(s).
+   criteria  =  AIC
+   truncation  =  15
+
+Summary for Individuals
+
+Summary Statistics
+
+      mean.Cover.Area mean.Effort   mean.n mean.n.miss.dist  mean.ER mean.se.ER sd.mean.ER
+A            31311.21     44.2963 317.7728         282.9149 7.198031  0.4285971  0.4063250
+B            17671.46     25.0000 179.8358         135.0060 7.193433  0.5673445  0.5307190
+Total        48982.67     69.2963 497.6086         417.9209 7.190676  0.3428327  0.3238835
+
+Estimates of Abundance (N)
+
+      Truth mean.Estimate percent.bias   RMSE CI.coverage.prob mean.se sd.of.means
+A       500        489.98        -2.00  64.05             0.96   67.27       63.29
+B       500        490.17        -1.97  72.17             0.95   71.93       71.54
+Total  1000        980.15        -1.99 128.67             0.96  130.40      127.19
+
+Estimates of Density (D)
+
+      Truth mean.Estimate percent.bias        RMSE CI.coverage.prob     mean.se sd.of.means
+A      0.05    0.04899792    -2.004155 0.006404649         0.958959 0.006727438 0.006328939
+B      0.05    0.04901679    -1.966413 0.007217421         0.954955 0.007193382 0.007153719
+Total  0.05    0.04900736    -1.985284 0.006433529         0.955956 0.006520073 0.006359673
+
+Detection Function Values
+
+  mean.observed.Pa mean.estimate.Pa sd.estimate.Pa mean.ESW sd.ESW
+1             0.04             0.21           0.03     3.16   0.39
 ```
