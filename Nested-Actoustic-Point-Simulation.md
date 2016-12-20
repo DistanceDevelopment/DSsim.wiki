@@ -15,13 +15,21 @@ set.seed(285)
 poly1 <- data.frame(x = c(0,0,100,100,0), y = c(0,100,100,0,0))
 poly2 <- data.frame(x = c(200,200,300,300,200), y = c(10,110,110,10,10))
 coords <- list(list(poly1), list(poly2))
+# Make the region with the coordinates
+# All other values are left as default implying units are in metres, and strata will be named "A" and "B" and 
+# study region named "region".
 region <- make.region(coords = coords)
 plot(region)
 
 # Create a constant density surface
 density <- make.density(region)
+# Plot the density surface in block style
 plot(density, style = "blocks")
 plot(region, add = TRUE)
+
+```
+![Transects Image](nesteddensityplot.png)
+```
 
 # Make population with 500 individuals in each strata
 pop.desc <- make.population.description(region, 
@@ -52,7 +60,6 @@ plot(transects)
 
 ```
 ![Transects Image](nestedpointtransects.png)
-
 ```
 
 # Define the analyses
