@@ -22,6 +22,8 @@ region <- make.region(coords = coords)
 plot(region)
 
 # Create a constant density surface
+# The default parameters will mean that the x and y spacing will be 5 and the 
+# underlying surface will have a constant value of 1
 density <- make.density(region)
 # Plot the density surface in block style
 plot(density, style = "blocks")
