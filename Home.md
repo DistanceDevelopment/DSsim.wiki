@@ -5,7 +5,7 @@ This page provides links to some example code to help in the creation of simulat
 <h2>Example Simulations</h2>
 
 [Simple Systematic Point Transect Simulation](Simple Systematic Point Simulation)
-Features:
+
 * DSsim generated systematic point transect design
 
 [Nested Actoustic Point Transect Simulation](Nested Actoustic Point Simulation)
