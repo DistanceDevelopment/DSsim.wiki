@@ -16,20 +16,24 @@ plot(region)
 
 # Create flat density surface
 density <- make.density(region)
+# Plotting density grid as points (the default style)
 plot(density)
 plot(region, add = TRUE)
 
 # Create a population of 2000, need to give it non default region and density
 pop.desc <- make.population.description(region, density, N = 2000)
 
-# Define detectability
+# Define detectability, by default a half normal (hn) detection function will be used
 detect <- make.detectability(scale.param = 20, truncation = 60)
 
 # specify design
+# default for point is a systematic placement with a spacing of 100
 design <- make.design("point")
 
 # Define analysis
-analyses <- make.ddf.analysis.list(truncation = 60)
+analyses <- make.ddf.analysis.list(dsmodel = list(~cds(key = "hn", formula = -1)), 
+                                   criteria = "AIC",
+                                   truncation = 60)
 
 # Put everything together as a simulation
 sim <- make.simulation(999, 
