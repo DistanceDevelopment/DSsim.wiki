@@ -16,8 +16,8 @@ poly1 <- data.frame(x = c(0,0,100,100,0), y = c(0,100,100,0,0))
 poly2 <- data.frame(x = c(200,200,300,300,200), y = c(10,110,110,10,10))
 coords <- list(list(poly1), list(poly2))
 # Make the region with the coordinates
-# All other values are left as default implying units are in metres, and strata will be named "A" and "B" and 
-# study region named "region".
+# All other values are left as default implying units are in metres, and strata will 
+# be named "A" and "B" and study region named "region".
 region <- make.region(coords = coords)
 plot(region)
 
