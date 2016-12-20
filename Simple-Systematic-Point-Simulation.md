@@ -89,7 +89,7 @@ Estimates of Abundance:
                       population sizes across simulation for Poisson N.
    mean.Estimate    : mean estimate of abundance across simulation.
    percent.bias     : the percentage of bias in the estimates.
-   RMSE             : root mean squared error
+   RMSE             : root mean squared error/no.successful reps
    CI.coverage.prob : proportion of times the 95% confidence interval 
                       contained the true value.
    mean.se          : the mean standard error of the estimates of 
@@ -100,7 +100,7 @@ Estimates of Density:
    Truth            : true average density.
    mean.Estimate    : mean estimate of density across simulation.
    percent.bias     : the percentage of bias in the estimates.
-   RMSE             : root mean squared error
+   RMSE             : root mean squared error/no.successful reps
    CI.coverage.prob : proportion of times the 95% confidence interval 
                       contained the true value.
    mean.se          : the mean standard error of the estimates.
