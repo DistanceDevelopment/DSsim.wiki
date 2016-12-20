@@ -90,7 +90,7 @@ In this simulation setup we can see that there are two types of detections in th
 ```
 
 point.sim <- run(point.sim)
-summary(point.sim)
+summary(point.sim, description.summary = FALSE)
 
 Region:  region
 No. Repetitions:  999
