@@ -1,5 +1,4 @@
-This simulation sets up a square study area of 1000 by 1000 km and uses a
-systematic grid of point transect spaced at 100 km intervals.
+This simulation sets up a square study area of 1000 by 1000 km. The population is a fixed size of 2000 individuals and has an even density throughout the study region. The detectability of the individuals is based on a half-normal detection function with sigma / scale parameter of 20km and sightings are truncated at 60km (a rather optomistic detection function!). The survey design uses a systematic grid of point transect spaced at 100 km intervals. The resulting data are analysed by fitting a half-normal detection function.
 
 ```
 #Load DSsim
