@@ -15,7 +15,7 @@ This page provides links to some example code to help in the creation of simulat
 
 [Line Transect Truncation and Covariate Simulations (Vignette)](Line Transect Truncation and Covariate Simulations)
 * Background Information
-* Individual level covariates (affecting detecability)
+* Individual level covariates (affecting detectability)
 * Model uncertainty
 * Covariate detection function models
 * DSsim generated systematic line transect surveys
