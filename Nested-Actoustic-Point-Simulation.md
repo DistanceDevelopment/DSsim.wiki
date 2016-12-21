@@ -54,7 +54,7 @@ design <- make.design(transect.type = "point",
                       nested.space = c(3,2))
 
 # Generate some example transects
-transects <- generate.transects(design, region = region, silent = TRUE)
+transects <- generate.transects(design, region = region)
 plot(region)
 # Purple triangles are complex detectors (record distances)
 # Blue circles are simple detector (do not record distances)
