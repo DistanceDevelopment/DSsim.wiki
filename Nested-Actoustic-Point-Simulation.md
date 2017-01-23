@@ -1,6 +1,6 @@
-This simulation demonstrates a nested point transect design developed to investigate acoustic survey techniques using two different types of detector. Acoustic detectors which can determine distance are very expensive to make and deploy but simple detectors cannot determine the distance detections were made at.
+This simulation demonstrates a nested point transect design developed to investigate acoustic survey techniques using two different types of detector. Acoustic detectors which can determine distance are very expensive to make and deploy but more simple detectors cannot determine the distance detections were made at.
 
-This simulation therefore implements a design using a combination of these detectors. The distances collected from the complex detectors are used to fit the detection function while the encounter rate is obtained from all detectors.
+This simulation implements a design using a combination of these two types of detector. The distances collected from the complex detectors are used to fit the detection function while the encounter rate is obtained from all detectors.
 
 It is important to understand that to replicate reality truncation distances should be very large (where probability of detection is extremely low) as it will not be possible when carrying out the actual surveys to determine which detections on the simple detectors are within a truncation distance and which are not. 
 
