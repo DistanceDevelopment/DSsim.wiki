@@ -30,7 +30,7 @@ detect <- make.detectability(scale.param = 20, truncation = 60)
 design <- make.design("point")
 
 # Define analysis
-analyses <- make.ddf.analysis.list(dsmodel = list(~cds(key = "hn")), 
+analyses <- make.ddf.analysis.list(dsmodel = list(~cds(key = "hn", formula = ~1)), 
                                    criteria = "AIC",
                                    truncation = 60)
 
